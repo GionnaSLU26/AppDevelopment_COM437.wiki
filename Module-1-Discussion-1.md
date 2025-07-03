@@ -2,6 +2,7 @@ Week 1 Discussion 1
 
 
 Part 1
+
 Mobile app development for Android can be done in several ways, depending on the needs of the app and the resources available. 
 •	Native Android Development is the most traditional approach where apps are built specifically for the Android operating system using Java or Kotlin language and tools such as Android Studio, which is Google’s official development environment. According to Promatics (2023), native apps usually perform very well and have full access to all of Android’s features, like the camera, GPS, sensors, and notifications. However, developing natively can take more time and cost more because the apps are built only for Android and require separate development for other platforms (Promatics, 2023). 
 •	Cross-Platform Development, which allows developers to write a single codebase that works on both Android and iOS. Popular tools for this include Flutter, created by Google, which uses the Dart language; React Native, developed by Facebook, which uses JavaScript and React; and .NET MAUI from Microsoft, which uses C# and .NET. Cross-platform tools can save time and money because developers don’t need to build separate apps for each platform (Promatics, 2023).
@@ -17,10 +18,14 @@ Android is a mobile operating system built on a special version of Linux. It was
 •	 Android 10 (2019): Brought in system-wide dark mode and advanced privacy settings (Android Developers, 2024).
 •	Android 12 (2021): Introduced “Material You,” which personalizes the user interface based on user-chosen colors (Android Developers, 2024).
 •	Android 14 (2024): Focuses on privacy enhancements, battery optimization, and better support for foldable and large-screen devices (Android Developers, 2024).
+
 Part II:
+
 	As someone new to app development, I’m excited about this, even though I’ve been feeling a bit stressed about our project. After browsing through the MIT App Inventor, one of the options that I think could help me most is the ability to create apps by dragging and connecting blocks instead of writing code. journey (MIT App Inventor, 2025). The MIT App Inventor can help me learn the basics of app development in a simple and fun way. It gives me the confidence to try out ideas and see how apps come together without feeling overwhelmed by complicated code. It’s a great stepping stone before moving on to more advanced tools later on in my learning journey. 
 	GitHub is an online platform where developers can store and manage their code (GitHub, 2025). To me, GitHub is like Google Docs for coding because it keeps track of every change made, so you can go back to earlier versions if something doesn’t seem to work. For me, learning how to use GitHub could help me feel more confident because it means I’d have a way to save my work, avoid losing progress, and collaborate with others. It also seems like it would help me become a better developer by allowing me to look at other people’s code and learn from it.
+
 Reference:
+
 Android Developers. (2024). Platform releases. https://developer.android.com/about/versions
 GitHub. (2025). GitHub Desktop. https://desktop.github.com/download/
 MIT App Inventor. (2025). Get started. Massachusetts Institute of Technology. http://appinventor.mit.edu/explore/get-started
